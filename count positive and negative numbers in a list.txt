@@ -1,0 +1,25 @@
+# List of numbers
+lst = [1, 2, 3, -1, -2, -3]
+
+# Variables to count positive and negative numbers
+positive = 0
+negative = 0
+
+# Loop through each element in the list
+for i in lst:
+    
+    # Check if the number is positive
+    if i > 0:
+        positive += 1   # Increase positive count
+    
+    # Check if the number is negative
+    elif i < 0:
+        negative += 1   # Increase negative count
+
+# Print the final counts
+print("positive count:", positive)
+print("negative count:", negative)
+
+#sample output
+#positive count: 3
+#negative count: 3

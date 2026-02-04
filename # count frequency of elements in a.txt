@@ -1,0 +1,29 @@
+# count frequency of elements in a list
+lst = [2, 2, 5, 5, 5, 3, 3]
+
+# List to keep track of already counted elements
+checked = []
+
+# Outer loop to pick each element from the list
+for i in lst:
+    
+    # Check if this element is already processed
+    if i not in checked:
+        count = 0   # Reset count for the new element
+        
+        # Inner loop to count occurrences of the element
+        for j in lst:
+            if i == j:
+                count += 1   # Increase count when match is found
+        
+        # Print the element and its frequency
+        print(i, "occurs", count, "times")
+        
+        # Add the element to checked list to avoid repetition
+        checked.append(i)
+
+#sample output
+#2 occurs 2 times
+#5 occurs 3 times
+#3 occurs 2 times
+

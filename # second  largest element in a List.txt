@@ -1,0 +1,33 @@
+# second  largest element in a List 
+lst = [2, 3, 4, 7, 9]
+
+# Assume first element is the largest
+largest = lst[0]
+
+# Assume first element is also the second largest (temporary)
+second = lst[0]
+
+# Loop through each element in the list
+for i in lst:
+
+    # If current element is greater than the largest found so far
+    if i > largest:
+        # Old largest becomes the second largest
+        second = largest
+        
+        # Update largest with the current element
+        largest = i
+
+    # If current element is less than largest
+    # but greater than second largest
+    # and not equal to largest (to avoid duplicates)
+    elif i > second and i != largest:
+        # Update second largest
+        second = i
+
+# Print the second largest element
+print("second largest:", second)
+
+
+#sample output
+#secong largest = 7

@@ -1,0 +1,17 @@
+# First list
+lst1 = [1, 2, 3]
+
+# Second list
+lst2 = [3, 4, 5]
+
+# Loop through each element in the first list
+for i in lst1:
+    
+    # Loop through each element in the second list
+    for j in lst2:
+        
+        # Check if elements from both lists are equal
+        if i == j:
+            print("common element:",i)
+#sample output
+#common element:3

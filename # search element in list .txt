@@ -1,0 +1,20 @@
+# List of elements
+lst = [10, 20, 30, 40, 50]
+
+key = 30          # element to search
+index = -1        # default value if element not found
+
+# Loop through list using index
+for i in range(len(lst)):
+    if lst[i] == key:
+        index = i
+        break
+
+# Print result
+if index != -1:
+    print("Element found at index:", index)
+else:
+    print("Element not found")
+
+#sample output
+#Element found at index: 2
